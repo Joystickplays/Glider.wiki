@@ -1,3 +1,4 @@
+# Creating sections
 Glider provides you with sections to organize your tools into separate categories/screens.
 
 ```lua
