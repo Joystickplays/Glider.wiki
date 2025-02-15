@@ -11,6 +11,7 @@ And set your GUI's properties like name.
 ```lua
 gliderLibrary.set({
 	title = "GUI name",
-	barBackgroundImage = "rbxassetid://123456789" -- Faint, smooth background image to personalize
+	barBackgroundImage = "rbxassetid://123456789", -- Faint, smooth background image to personalize
+	barBorderColor = Color3.fromRGB(0, 0, 0) -- Translucent border around the menu
 })
 ```
