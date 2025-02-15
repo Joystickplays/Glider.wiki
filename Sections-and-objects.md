@@ -3,6 +3,8 @@ Glider provides you with sections to organize your tools into separate categorie
 ```lua
 section = gliderLibrary.newSection("Section name")
 ```
+![Sections](https://github.com/user-attachments/assets/5b6991fc-4023-4124-8122-0061bffd7328)
+
 
 Add objects into your section:
 ```lua
@@ -49,12 +51,15 @@ section:newObject("toggle", {
 })
 ```
 ## Seekbar/Slider
-> A seekbar/slider that allows for number adjusting, 0 to 100 (scaling them is on you)  
+> A seekbar/slider that allows for number adjusting, with snappable values
 >
 > ![Seekbar](https://github.com/user-attachments/assets/73cb4711-1d54-45b8-8352-7b77421a5dfe)
 ```lua
 section:newObject("seekbar", {
 	Label = "Description of the seekbar/slider",
+	MaxValue = 7,
+	SnapInterval = 1,
+	DefaultValue = 5,
 	OnProgressChanged = function(progress)
 		print("Callback on progress changed")
 	end
